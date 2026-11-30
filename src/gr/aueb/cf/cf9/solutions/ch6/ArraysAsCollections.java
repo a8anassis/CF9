@@ -15,11 +15,10 @@ public class ArraysAsCollections {
                 break;
             }
         }
-
         return positionToReturn;
     }
 
-    public static void getEvens(int[] arr) {
+    public static void printEvens(int[] arr) {
         for (int el : arr) {
             if (el % 2 == 0) System.out.println(el);
         }
@@ -46,16 +45,15 @@ public class ArraysAsCollections {
         return isAnyPositive;
     }
 
-    public static boolean AllArePositive(int[] arr) {
-
-        int count = 0;
+    public static boolean allArePositive(int[] arr) {
+        boolean areAllPositive = true;
 
         for (int el : arr) {
-            if (el > 0) {
-                count++;
+            if (el <= 0) {
+                areAllPositive = false;
+                break;
             }
         }
-
-        return count == arr.length;
+        return areAllPositive;
     }
 }

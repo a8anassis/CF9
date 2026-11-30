@@ -31,9 +31,9 @@ public class Main {
             try {
                 switch (option) {
                     case "1" -> {
-                        System.out.println("Παρακαλώ εισάγετε το iban");
+                        System.out.print("Παρακαλώ εισάγετε το iban: ");
                         iban = scanner.nextLine().trim();
-                        System.out.println("Παρακαλώ εισάγετε το υπόλοιπο");
+                        System.out.print("Παρακαλώ εισάγετε το υπόλοιπο: ");
                         BigDecimal balance = new BigDecimal(scanner.nextLine().trim());
 
                         AccountReadOnlyDTO readOnlyDTO = accountController.createNewAccount(iban, balance);
@@ -43,7 +43,7 @@ public class Main {
                     case "2" -> {
                         System.out.print("Παρακαλώ εισάγετε το iban: ");
                         iban = scanner.nextLine().trim();
-                        System.out.println("Παρακαλώ εισάγετε το ποσό κατάθεσης");
+                        System.out.print("Παρακαλώ εισάγετε το ποσό κατάθεσης: ");
                         BigDecimal depositAmount = new BigDecimal(scanner.nextLine().trim());
 
                         accountController.deposit(iban, depositAmount);
@@ -53,7 +53,7 @@ public class Main {
                     case "3" -> {
                         System.out.print("Παρακαλώ εισάγετε το iban: ");
                         iban = scanner.nextLine().trim();
-                        System.out.println("Παρακαλώ εισάγετε το ποσό ανάληψης");
+                        System.out.print("Παρακαλώ εισάγετε το ποσό ανάληψης: ");
                         BigDecimal withdrawAmount = new BigDecimal(scanner.nextLine().trim());
 
                         accountController.withdraw(iban, withdrawAmount);
@@ -103,6 +103,6 @@ public class Main {
         System.out.println("4. Ερώτηση Υπολοίπου");
         System.out.println("5. Εκτύπωση όλων των λογαριασμών");
         System.out.println("6. Έξοδος");
-        System.out.println("Εισάγετε μία επιλογή");
+        System.out.print("Εισάγετε μία επιλογή: ");
     }
 }
